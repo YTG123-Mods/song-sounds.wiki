@@ -79,3 +79,12 @@ or
 }
 ```
 You can also put named notes *and* letter notes in the same song, but why would you?
+
+---------------
+Tip: While you're developing your data pack, create a "load" function. Add that function to the `minecraft:load` function tag, and insert
+```mcfunction
+setsong <namespace>:<song>
+```
+to it, while <namespace> is the namespace you chose and <song> is the song you're currently working on.
+
+This will automatically set the current song to the song you're currently working on, so you don't have to switch every time you `/reload`.
