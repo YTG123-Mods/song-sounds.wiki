@@ -28,12 +28,12 @@ D = #, sharp <br />
 B = b, flat <br />
 
 Letter notes are things like:
-* C_1
-* D_1
-* E_1
-* F_2
-* F_SHARP_1
-* F_FLAT_1
+* C_1 (C of the first octave)
+* D_1 (D of the first octave)
+* E_1 (E of the first octave)
+* F_2 (F of the second octave)
+* F_SHARP_1 (F# of the first octave)
+* F_FLAT_1 (Fb of the first octave)
 
 An example C Major scale can be:
 ```json
@@ -78,4 +78,4 @@ or
     ]
 }
 ```
-You can also put named notes and letter notes in the same song, but why would you?
+You can also put named notes *and* letter notes in the same song, but why would you?
