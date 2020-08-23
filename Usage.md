@@ -11,6 +11,8 @@ Note: The mod will completely ignore unknown notes (aside from a little warning 
 This mod adds a command, `/setsong <song>`, which allows you to switch to another song!
 You need to have at least permission level 2 (The same permission level as command blocks).
 
+When a custom datapack adds it's own song, you can switch to it with the `<namespace>:<name>` Identifier, where <namespace> what the datapack author chose. But you don't have to remember that, since Auto-Completion is a thing.
+
 Note: You can't switch to the `songsounds:empty` song, it is used internally. <br />
 Note 2: Each time you `/reload`, the song is changed to `songsounds:rickroll` and the note and section are turned into `0`.
 
