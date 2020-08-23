@@ -85,6 +85,6 @@ Tip: While you're developing your data pack, create a "load" function. Add that 
 ```mcfunction
 setsong <namespace>:<song>
 ```
-to it, while <namespace> is the namespace you chose and <song> is the song you're currently working on.
+to it, while `<namespace>` is the namespace you chose and `<song>` is the song you're currently working on.
 
 This will automatically set the current song to the song you're currently working on, so you don't have to switch every time you `/reload`.
