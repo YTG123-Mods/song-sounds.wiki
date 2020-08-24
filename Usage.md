@@ -25,4 +25,4 @@ Useful when you're making a data pack and want to continue from where you left o
 ### The built-in songs aren't enough for me, I want more!
 You can do two things.
 1. [Make a custom Data Pack](Datapacks)
-1. Download the [Song Extension Packs](Song Extension Packs) .
+1. Download the [Song Extension Packs](Song-Extension-Packs).
