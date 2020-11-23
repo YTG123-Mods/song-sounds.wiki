@@ -13,12 +13,13 @@ Great! Here are the requirements:
 ```gradle
 repositories {
     maven {
-        url = "https://jitpack.io"
+        url = "https://ytg1234.github.io/maven"
     }
 }
 ```
 * And add the following inside the `dependencies` block:
 ```gradle
-modRuntime "com.github.YTG1234:song-sounds:2.1.0"
+modRuntime("io.github.ytg1234:song-sounds:+")
 ```
-* You may also add a welcome message to the pack, but it must only activate the first time a player joins the specific world. Take a look at the Meme Songs extension pack for example.
+    * You can also use `modImplementation` if you want access to the classes while developing.
+* You may also add a welcome message to the pack, but it must only activate the first time a player joins the specific world. Take a look at the Meme Songs extension pack for an example.
