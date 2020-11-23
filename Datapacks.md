@@ -8,12 +8,12 @@ Song files can have any name, but they have to be `json` files.
 `name` is The name of the Song. <br />
 `sections` is a json array of Sections. <br />
 
-Sections are json object that represent sections inside a song. <br />
+Sections are json objects that represent sections inside a song. <br />
 Section file structure: <br />
 `name` is the name of the Section. <br />
 `notes` is a json array of Notes. <br />
 
-Notes are string that represent Minecraft Note Block Notes. <br />
+Notes are strings that represent Minecraft Note Block Notes. <br />
 Minecraft, in general has two octaves you can play. To play the first one, just add `_1` to the end of your note. To play the second one, just add `_2` to the end of your note. A special case is with `F#`, that has three occurrences. In this mod they are just `_0`, `_1` and `_2`. <br />
 There are two ways to define a note: the named way and the letter way. <br />
 Named notes are things like:
