@@ -21,6 +21,5 @@ repositories {
 ```gradle
 modRuntime("io.github.ytg1234:song-sounds:+")
 ```
-
-    * You can also use `modImplementation` if you want access to the classes while developing.
+* You can also use `modImplementation` if you want access to the classes while developing.
 * You may also add a welcome message to the pack, but it must only activate the first time a player joins the specific world. Take a look at the Meme Songs extension pack for an example.
