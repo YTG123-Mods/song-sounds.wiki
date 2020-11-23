@@ -15,17 +15,17 @@ Section file structure: <br />
 
 Notes are strings that represent Minecraft Note Block Notes. <br />
 Minecraft, in general has two octaves you can play. To play the first one, just add `_1` to the end of your note. To play the second one, just add `_2` to the end of your note. A special case is with `F#`, that has three occurrences. In this mod they are just `_0`, `_1` and `_2`. <br />
-There are two ways to define a note: the named way and the letter way. <br />
-Named notes are things like:
+There are two ways to define a note: the named (solfége) way and the letter way. <br />
+Named (solfége) notes are things like:
 * DO_1 (C of the first octave)
 * RE_1 (D of the first octave)
 * MI_1 (E of the first octave)
 * FA_2 (F of the second octave)
 * FA_D_1 (F# of the first octave)
-* FA_B_1 (Fb of the first octave)
+* FA_B_1 (F♭ of the first octave)
 
 D = #, sharp <br />
-B = b, flat <br />
+B = ♭, flat <br />
 
 Letter notes are things like:
 * C_1 (C of the first octave)
@@ -33,7 +33,7 @@ Letter notes are things like:
 * E_1 (E of the first octave)
 * F_2 (F of the second octave)
 * F_SHARP_1 (F# of the first octave)
-* F_FLAT_1 (Fb of the first octave)
+* F_FLAT_1 (F♭ of the first octave)
 
 An example C Major scale can be:
 ```json
