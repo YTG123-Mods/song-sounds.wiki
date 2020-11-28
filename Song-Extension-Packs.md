@@ -8,7 +8,7 @@ Great! Here are the requirements:
 * The Mod ID (defined in `fabric.mod.json`) has to follow the following standard: `<subject>-ext-pack`. `<subject>` is the subject of the pack, e. g. `meme`, `classical` and so on.
 * All songs have to be under the `ext` namespace, and in the folder `data/ext/songs/<subject>/`, while `<subject>` is the same thing as above, but can be plural, e. g. `memes`.
 * The mod must *NOT* have **any** Java code at all. You can customize `fabric.mod.json`. That means the you may remove the default main entrypoint.
-* The mod must depend on `fabricloader` *and* `songsounds` version `>=2.1.0`. Leave the `fabricloader` version at whatever the default it. The mod does not have to depend on `fabric`, as `songsounds` already depends on it.
+* The mod must depend on `fabricloader` *and* `songsounds` version `~4.0`. Leave the `fabricloader` version at whatever the default it. The mod does not have to depend on `fabric`, as `songsounds` already depends on it.
 * If you want to test your songs while developing, add the following to your `build.gradle`, after the `plugins` section:
 ```gradle
 repositories {
@@ -19,7 +19,7 @@ repositories {
 ```
 * And add the following inside the `dependencies` block:
 ```gradle
-modRuntime("io.github.ytg1234:song-sounds:+")
+modRuntime("io.github.ytg1234:song-sounds:4.0.0")
 ```
 * You can also use `modImplementation` if you want access to the classes while developing.
 * You may also add a welcome message to the pack, but it must only activate the first time a player joins the specific world. Take a look at the Meme Songs extension pack for an example.
