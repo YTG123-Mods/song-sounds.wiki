@@ -4,11 +4,13 @@ Official Extension Packs:
 * The [Meme Songs](https://github.com/YTG1234/meme-song-extension-pack/) Extension Pack.
 
 ## I want to make my own extension pack and get it onto the official list!
+You can use [the template](https://github.com/YTG123-Mods/ext-pack-template) for an easy start.
+
 Great! Here are the requirements:
 * The Mod ID (defined in `fabric.mod.json`) has to follow the following standard: `<subject>-ext-pack`. `<subject>` is the subject of the pack, e. g. `meme`, `classical` and so on.
 * All songs have to be under the `ext` namespace, and in the folder `data/ext/songs/<subject>/`, while `<subject>` is the same thing as above, but can be plural, e. g. `memes`.
 * The mod must *NOT* have **any** Java code at all. You can customize `fabric.mod.json`. That means the you may remove the default main entrypoint.
-* The mod must depend on `fabricloader` *and* `songsounds` version `~4.0`. Leave the `fabricloader` version at whatever the default it. The mod does not have to depend on `fabric`, as `songsounds` already depends on it.
+* The mod must depend on `songsounds` version `~4.0`. The mod does not have to depend on `fabric`, as `songsounds` already depends on it.
 * If you want to test your songs while developing, add the following to your `build.gradle`, after the `plugins` section:
 ```gradle
 repositories {
