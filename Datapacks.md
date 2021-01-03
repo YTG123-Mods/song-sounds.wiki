@@ -14,7 +14,7 @@ Section file structure: <br />
 `notes` is a json array of Notes. <br />
 
 Notes are strings that represent Minecraft Note Block Notes. <br />
-Vanilla Minecraft has a limit to how many notes you can play, but Song Sounds [removes this limit](https://github.com/YTG1234/song-sounds/blob/master/src/main/java/io/github/ytg1234/songsounds/base/mixin/SoundSystemMixin.java). So, in Song Sounds, there are four octaves. To play the first one, just add `_0` to the end of your note. To play the second one, just add `_1` to the end of your note. It's the same with `_2` and `_3`.<br />
+Vanilla Minecraft has a limit to how many notes you can play, but Song Sounds [removes this limit](https://github.com/YTG123-Mods/song-sounds/blob/master/src/main/java/io/github/ytg1234/songsounds/base/mixin/SoundSystemMixin.java). So, in Song Sounds, there are four octaves. To play the first one, just add `_0` to the end of your note. To play the second one, just add `_1` to the end of your note. It's the same with `_2` and `_3`.<br />
 There are two ways to define a note: the named (Solfége) way and the letter way. <br />
 Named (Solfége) notes are things like:
 * DO_1 (C of the second octave)
