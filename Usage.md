@@ -13,9 +13,7 @@ You need to have at least permission level 2 (The same permission level as comma
 
 When a custom datapack adds it's own song, you can switch to it with the `<namespace>:<name>` Identifier, where <namespace> what the datapack author chose. But you don't have to remember that, since Auto-Completion is a thing.
 
-Note: You can't switch to the `songsounds:empty` song, it is used internally. <br />
-Note 2: Each time you `/reload`, the song is changed to `songsounds:rickroll` and the note and section are turned into `0`.
-
+Note: You can't switch to the `songsounds:empty` song, it is used internally.
 ### How to switch to a specific note
 This mod adds a command, `/note <section> <note>`, which allows you to switch to a note (specified by `<note>`), in a section speficied by `<section>`.
 
