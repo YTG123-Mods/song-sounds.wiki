@@ -5,6 +5,9 @@ Song files (which are `.json` files), are located at `data/<namespace>/songs/` i
 Song files can have any name, but they have to be `json` files.
 
 ### Song file Structure
+
+**Tip: If you want IDE suggestions while editing/creating Song Sounds songs, set the `$schema` field of the Json file to `https://github.com/YTG1234/schemas/raw/main/schemas/songsounds/song.json`**.
+
 `name` is The name of the Song. <br />
 `sections` is a json array of Sections. <br />
 
