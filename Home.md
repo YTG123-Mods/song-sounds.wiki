@@ -1,7 +1,1 @@
-Welcome to the Song Sounds wiki!
-
-Here you can find detailed documentation on how to use Song Sounds, making datapacks and more!
-
-[Installation](Installation)<br />
-[Datapack Creation](Datapacks)<br />
-[General Usage](Usage)
+The *Song Sounds* wiki has been moved over [to GitLab](https://gitlab.com/ytg123-mods/song-sounds/-/wikis/).
